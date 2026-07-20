@@ -14,7 +14,23 @@ and you can save/load a project `.json` to move between machines.
 npm install
 npm run dev      # http://localhost:5173
 npm run build    # static build in dist/ — host anywhere (Vercel, Netlify, GitHub Pages)
+npm run preview  # serve the built dist/ locally, to check the build before deploying
 ```
+
+## Deploy (Vercel)
+
+Import the repo at [vercel.com/new](https://vercel.com/new). `vercel.json` pins the settings, so
+the defaults Vercel proposes should already be correct:
+
+| Setting          | Value           |
+| ---------------- | --------------- |
+| Framework preset | Vite            |
+| Install command  | `npm install`   |
+| Build command    | `npm run build` |
+| Output directory | `dist`          |
+
+No environment variables, no serverless functions — it's a fully static client-side app, so the
+free tier is enough. Pushes to `main` deploy to production; other branches get preview URLs.
 
 ## Workflow
 
