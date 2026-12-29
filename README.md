@@ -5,6 +5,8 @@ Devpost exports, configure rooms / stations / tracks / timing, auto-generate a c
 schedule, then export a public schedule, an internal schedule, and per-station judge scoresheets
 as a single editable `.xlsx`.
 
+[Try it live](https://judging-scheduler.vercel.app)
+
 Everything runs in the browser — no backend, no accounts. State autosaves to `localStorage`,
 and you can save/load a project `.json` to move between machines.
 
